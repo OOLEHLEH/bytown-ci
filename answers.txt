@@ -1,0 +1,3 @@
+Q1: The "needs: test" dependency makes the package job wait until the test jobs finish successfully. If one test job fails, the package job is skipped.
+Q2: The difference between continuous delivery and continuous deployment is that continuous delivery requires manual approval before releasing software, while continuous deployment automatically releases changes to production once all tests and checks pass.
+Q3: One important difference between Jenkins and Github Actions is that Github Actions is built into Github, while Jenkins is a separate automation server. A company might choose Jenkins because it offers more control over its CI/CD setup and configuration.
